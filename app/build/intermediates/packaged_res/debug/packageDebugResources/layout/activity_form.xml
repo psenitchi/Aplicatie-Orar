@@ -1,0 +1,27 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp" android:background="#EDF2F8">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Disciplina" android:textSize="16sp" android:textColor="#192B44" android:padding="6dp" />
+        <EditText android:id="@+id/subject" android:layout_width="match_parent" android:layout_height="48dp" android:hint="Denumirea disciplinei" android:singleLine="true" android:maxLength="200" android:background="@drawable/card_bg" android:padding="12dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Profesor" android:textSize="16sp" android:textColor="#192B44" android:padding="6dp" />
+        <EditText android:id="@+id/teacher" android:layout_width="match_parent" android:layout_height="48dp" android:hint="Numele profesorului" android:singleLine="true" android:maxLength="200" android:background="@drawable/card_bg" android:padding="12dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Sala" android:textSize="16sp" android:textColor="#192B44" android:padding="6dp" />
+        <EditText android:id="@+id/room" android:layout_width="match_parent" android:layout_height="48dp" android:hint="Numărul sălii" android:singleLine="true" android:maxLength="200" android:background="@drawable/card_bg" android:padding="12dp" />
+        <Button android:id="@+id/date_button" android:layout_width="match_parent" android:layout_height="48dp" android:text="Alege data" android:textAllCaps="false" android:background="@drawable/button_bg" android:textColor="#FFFFFF" android:layout_marginTop="6dp" />
+        <TextView android:id="@+id/day_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="16sp" android:textColor="#192B44" android:padding="6dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Tipul lecției" android:textSize="16sp" android:textColor="#192B44" android:padding="6dp" />
+        <RadioGroup android:id="@+id/types" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:id="@+id/type_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Lecție" />
+            <RadioButton android:id="@+id/type_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Curs" />
+            <RadioButton android:id="@+id/type_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Seminar" />
+            <RadioButton android:id="@+id/type_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Laborator" />
+            <RadioButton android:id="@+id/type_4" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Examen" />
+        </RadioGroup>
+        <CheckBox android:id="@+id/mandatory" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Lecție obligatorie" />
+        <Button android:id="@+id/start_button" android:layout_width="match_parent" android:layout_height="48dp" android:text="Început" android:textAllCaps="false" android:background="@drawable/button_bg" android:textColor="#FFFFFF" android:layout_marginTop="6dp" />
+        <Button android:id="@+id/end_button" android:layout_width="match_parent" android:layout_height="48dp" android:text="Sfârșit" android:textAllCaps="false" android:background="@drawable/button_bg" android:textColor="#FFFFFF" android:layout_marginTop="6dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Observații" android:textSize="16sp" android:textColor="#192B44" android:padding="6dp" />
+        <EditText android:id="@+id/notes" android:layout_width="match_parent" android:layout_height="48dp" android:hint="Opțional" android:singleLine="true" android:maxLength="200" android:background="@drawable/card_bg" android:padding="12dp" />
+        <Button android:id="@+id/save" android:layout_width="match_parent" android:layout_height="48dp" android:text="Salvează" android:textAllCaps="false" android:background="@drawable/button_bg" android:textColor="#FFFFFF" android:layout_marginTop="6dp" />
+        <Button android:id="@+id/cancel" android:layout_width="match_parent" android:layout_height="48dp" android:text="Anulează" android:textAllCaps="false" android:background="@drawable/button_bg" android:textColor="#FFFFFF" android:layout_marginTop="6dp" />
+    </LinearLayout>
+</ScrollView>

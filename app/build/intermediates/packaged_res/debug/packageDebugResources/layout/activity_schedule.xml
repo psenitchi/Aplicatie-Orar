@@ -1,0 +1,17 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp" android:background="#EDF2F8">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Orarul meu" android:textSize="30sp" android:textColor="#192B44" android:padding="6dp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Inf-231-21 (InfR-47) • Sesiunea de iarnă" android:textSize="14sp" android:textColor="#192B44" android:padding="6dp" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="7–19 decembrie 2026" android:textSize="16sp" android:textColor="#192B44" android:padding="6dp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Button android:id="@+id/add" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:text="+ Lecție" android:textAllCaps="false" android:background="@drawable/button_bg" android:textColor="#FFFFFF" android:layout_marginTop="6dp" />
+        <Button android:id="@+id/stats" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:text="Statistici" android:textAllCaps="false" android:background="@drawable/button_bg" android:textColor="#FFFFFF" android:layout_marginTop="6dp" />
+    </LinearLayout>
+    <EditText android:id="@+id/search" android:layout_width="match_parent" android:layout_height="48dp" android:hint="Caută disciplină, profesor, sală" android:singleLine="true" android:maxLength="200" android:background="@drawable/card_bg" android:padding="12dp" />
+    <Spinner android:id="@+id/dates" android:layout_width="match_parent" android:layout_height="48dp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <Switch android:id="@+id/exams" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:text="Examene" />
+        <CheckBox android:id="@+id/mandatory" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:text="Obligatorii" />
+    </LinearLayout>
+    <TextView android:id="@+id/count" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="16sp" android:textColor="#192B44" android:padding="6dp" />
+    <ListView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:divider="@android:color/transparent" android:dividerHeight="8dp" />
+</LinearLayout>

@@ -1,0 +1,53 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="md.oraruniversitar"
+4    android:versionCode="2"
+5    android:versionName="3.1" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="23"
+9        android:targetSdkVersion="34" />
+10
+11    <application
+11-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:70-573
+12        android:allowBackup="false"
+12-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:148-175
+13        android:debuggable="true"
+14        android:extractNativeLibs="false"
+15        android:label="@string/app_name"
+15-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:83-115
+16        android:testOnly="true"
+17        android:theme="@style/AppTheme" >
+17-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:116-147
+18        <activity android:name="md.unischedule.FormActivity" />
+18-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:176-216
+18-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:186-214
+19        <activity android:name="md.unischedule.DetailsActivity" />
+19-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:216-259
+19-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:226-257
+20        <activity android:name="md.unischedule.StatsActivity" />
+20-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:259-300
+20-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:269-298
+21        <activity android:name="md.unischedule.ScheduleActivity" />
+21-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:300-344
+21-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:310-342
+22        <activity
+22-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:344-559
+23            android:name="md.unischedule.MainActivity"
+23-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:354-382
+24            android:exported="true" >
+24-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:383-406
+25            <intent-filter>
+25-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:407-548
+26                <action android:name="android.intent.action.MAIN" />
+26-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:422-473
+26-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:430-471
+27
+28                <category android:name="android.intent.category.LAUNCHER" />
+28-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:473-532
+28-->C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:483-530
+29            </intent-filter>
+30        </activity>
+31    </application>
+32
+33</manifest>

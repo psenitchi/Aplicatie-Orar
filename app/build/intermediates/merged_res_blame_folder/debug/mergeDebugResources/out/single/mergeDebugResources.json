@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "md.unischedule.app-debug-4:/drawable_card_bg.xml.flat",
+        "source": "md.unischedule.app-main-6:/drawable/card_bg.xml"
+    },
+    {
+        "merged": "md.unischedule.app-debug-4:/drawable_exam_bg.xml.flat",
+        "source": "md.unischedule.app-main-6:/drawable/exam_bg.xml"
+    },
+    {
+        "merged": "md.unischedule.app-debug-4:/layout_item_lesson.xml.flat",
+        "source": "md.unischedule.app-main-6:/layout/item_lesson.xml"
+    },
+    {
+        "merged": "md.unischedule.app-debug-4:/layout_activity_schedule.xml.flat",
+        "source": "md.unischedule.app-main-6:/layout/activity_schedule.xml"
+    },
+    {
+        "merged": "md.unischedule.app-debug-4:/layout_activity_details.xml.flat",
+        "source": "md.unischedule.app-main-6:/layout/activity_details.xml"
+    },
+    {
+        "merged": "md.unischedule.app-debug-4:/layout_activity_stats.xml.flat",
+        "source": "md.unischedule.app-main-6:/layout/activity_stats.xml"
+    },
+    {
+        "merged": "md.unischedule.app-debug-4:/drawable_button_bg.xml.flat",
+        "source": "md.unischedule.app-main-6:/drawable/button_bg.xml"
+    },
+    {
+        "merged": "md.unischedule.app-debug-4:/layout_activity_form.xml.flat",
+        "source": "md.unischedule.app-main-6:/layout/activity_form.xml"
+    }
+]

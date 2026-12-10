@@ -1,0 +1,14 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp" android:background="#EDF2F8">
+        <ImageView android:id="@+id/image" android:layout_width="64dp" android:layout_height="64dp" android:contentDescription="Tipul lecției" />
+        <TextView android:id="@+id/detail_subject" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="28sp" android:textColor="#192B44" android:padding="6dp" />
+        <TextView android:id="@+id/detail_type" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="16sp" android:textColor="#192B44" android:padding="6dp" />
+        <TextView android:id="@+id/detail_teacher" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="16sp" android:textColor="#192B44" android:padding="6dp" />
+        <TextView android:id="@+id/detail_room" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="16sp" android:textColor="#192B44" android:padding="6dp" />
+        <TextView android:id="@+id/detail_date" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="16sp" android:textColor="#192B44" android:padding="6dp" />
+        <TextView android:id="@+id/detail_duration" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="16sp" android:textColor="#192B44" android:padding="6dp" />
+        <TextView android:id="@+id/detail_notes" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="16sp" android:textColor="#192B44" android:padding="6dp" />
+        <Button android:id="@+id/modify" android:layout_width="match_parent" android:layout_height="48dp" android:text="Modifică" android:textAllCaps="false" android:background="@drawable/button_bg" android:textColor="#FFFFFF" android:layout_marginTop="6dp" />
+        <Button android:id="@+id/delete" android:layout_width="match_parent" android:layout_height="48dp" android:text="Șterge" android:textAllCaps="false" android:background="@drawable/button_bg" android:textColor="#FFFFFF" android:layout_marginTop="6dp" />
+    </LinearLayout>
+</ScrollView>

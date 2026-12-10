@@ -1,0 +1,65 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:1-584
+INJECTED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:1-584
+INJECTED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:1-584
+INJECTED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:1-584
+	package
+		INJECTED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:11-69
+application
+ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:70-573
+INJECTED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:70-573
+	android:extractNativeLibs
+		INJECTED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml
+	android:label
+		ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:83-115
+	android:allowBackup
+		ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:148-175
+	android:theme
+		ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:116-147
+activity#md.unischedule.FormActivity
+ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:176-216
+	android:name
+		ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:186-214
+activity#md.unischedule.DetailsActivity
+ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:216-259
+	android:name
+		ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:226-257
+activity#md.unischedule.StatsActivity
+ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:259-300
+	android:name
+		ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:269-298
+activity#md.unischedule.ScheduleActivity
+ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:300-344
+	android:name
+		ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:310-342
+activity#md.unischedule.MainActivity
+ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:344-559
+	android:exported
+		ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:383-406
+	android:name
+		ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:354-382
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:407-548
+action#android.intent.action.MAIN
+ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:422-473
+	android:name
+		ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:430-471
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:473-532
+	android:name
+		ADDED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml:1:483-530
+uses-sdk
+INJECTED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\Marin\Downloads\Orar_Universitar_v3_1\OrarUniversitar\app\src\main\AndroidManifest.xml

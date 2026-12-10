@@ -1,0 +1,45 @@
+{
+    "logs": [
+        {
+            "outputFile": "md.unischedule.app-mergeDebugResources-2:/values/values.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Marin\\Downloads\\Orar_Universitar_v3_1\\OrarUniversitar\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endColumns": "53",
+                        "endOffsets": "65"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "53",
+                        "endOffsets": "104"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Marin\\Downloads\\Orar_Universitar_v3_1\\OrarUniversitar\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "1,9",
+                        "startColumns": "4,4",
+                        "startOffsets": "16,460",
+                        "endLines": "8,12",
+                        "endColumns": "12,12",
+                        "endOffsets": "455,657"
+                    },
+                    "to": {
+                        "startLines": "3,11",
+                        "startColumns": "4,4",
+                        "startOffsets": "109,553",
+                        "endLines": "10,14",
+                        "endColumns": "12,12",
+                        "endOffsets": "548,750"
+                    }
+                }
+            ]
+        }
+    ]
+}

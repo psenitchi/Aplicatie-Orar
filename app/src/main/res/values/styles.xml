@@ -1,0 +1,14 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light">
+        <item name="android:colorAccent">#2458A6</item>
+        <item name="android:statusBarColor">#142944</item>
+        <item name="android:navigationBarColor">#142944</item>
+        <item name="android:windowBackground">#EDF2F8</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:actionBarStyle">@style/Bar</item>
+    </style>
+    <style name="Bar" parent="android:style/Widget.Material.Light.ActionBar.Solid">
+        <item name="android:background">#FFFFFF</item>
+        <item name="android:elevation">0dp</item>
+    </style>
+</resources>
